@@ -164,7 +164,7 @@ export function SignalsSection() {
   }, [])
 
   return (
-    <section id="signals" ref={sectionRef} className="relative py-32 pl-6 md:pl-28">
+    <section id="signals" ref={sectionRef} className="relative py-16 md:py-32 pl-6 md:pl-28">
       <div
         ref={cursorRef}
         className={cn(
@@ -177,7 +177,7 @@ export function SignalsSection() {
 
       <div ref={headerRef} className="mb-16 pr-6 md:pr-12">
         <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">01 / Perspectivas</span>
-        <h2 className="mt-4 font-[var(--font-bebas)] text-5xl md:text-7xl tracking-tight">IDEAS Y SEÑALES</h2>
+        <h2 className="mt-4 font-[var(--font-bebas)] text-4xl md:text-7xl tracking-tight">IDEAS Y SEÑALES</h2>
       </div>
 
       <div
@@ -209,7 +209,7 @@ function SignalCard({
     <>
       <article
         className={cn(
-          "group relative flex-shrink-0 w-80 cursor-pointer",
+          "group relative flex-shrink-0 w-[min(20rem,80vw)] cursor-pointer",
           "transition-transform duration-500 ease-out",
           "hover:-translate-y-2",
         )}

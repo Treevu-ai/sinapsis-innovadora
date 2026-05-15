@@ -90,20 +90,20 @@ export function PrinciplesSection() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="principles" className="relative py-32 pl-6 md:pl-28 pr-6 md:pr-12">
+    <section ref={sectionRef} id="principles" className="relative py-16 md:py-32 pl-6 md:pl-28 pr-6 md:pr-12">
       {/* Section header */}
       <div ref={headerRef} className="mb-24">
         <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">03 / Principios</span>
-        <h2 className="mt-4 font-[var(--font-bebas)] text-5xl md:text-7xl tracking-tight">EN LO QUE CREEMOS</h2>
+        <h2 className="mt-4 font-[var(--font-bebas)] text-4xl md:text-7xl tracking-tight">EN LO QUE CREEMOS</h2>
       </div>
 
       {/* Staggered principles */}
-      <div ref={principlesRef} className="space-y-24 md:space-y-32">
+      <div ref={principlesRef} className="space-y-16 md:space-y-32">
         {principles.map((principle, index) => (
           <article
             key={index}
-            className={`flex flex-col ${
-              principle.align === "right" ? "items-end text-right" : "items-start text-left"
+            className={`flex flex-col items-start text-left ${
+              principle.align === "right" ? "md:items-end md:text-right" : ""
             }`}
           >
             {/* Annotation label */}
@@ -111,7 +111,7 @@ export function PrinciplesSection() {
               {principle.number} / {principle.titleParts[0].text.split(" ")[0]}
             </span>
 
-            <h3 className="font-[var(--font-bebas)] text-4xl md:text-6xl lg:text-8xl tracking-tight leading-none">
+            <h3 className="font-[var(--font-bebas)] text-3xl md:text-6xl lg:text-8xl tracking-tight leading-tight">
               {principle.titleParts.map((part, i) =>
                 part.highlight ? (
                   <HighlightText key={i} parallaxSpeed={0.6}>
@@ -124,12 +124,12 @@ export function PrinciplesSection() {
             </h3>
 
             {/* Description */}
-            <p className="mt-6 max-w-md font-mono text-sm text-muted-foreground leading-relaxed">
+            <p className="mt-4 md:mt-6 max-w-sm md:max-w-md font-mono text-sm text-muted-foreground leading-relaxed">
               {principle.description}
             </p>
 
             {/* Decorative line */}
-            <div className={`mt-8 h-[1px] bg-border w-24 md:w-48 ${principle.align === "right" ? "mr-0" : "ml-0"}`} />
+            <div className="mt-6 md:mt-8 h-[1px] bg-border w-16 md:w-48" />
           </article>
         ))}
       </div>

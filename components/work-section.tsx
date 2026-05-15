@@ -13,7 +13,7 @@ const services = [
     title: "Identidad de Marca",
     medium: "Diseño",
     description: "Sistemas de identidad visual que comunican visión y generan conexión emocional duradera.",
-    span: "col-span-2 row-span-2",
+    span: "col-span-2 row-span-1 md:col-span-2 md:row-span-2",
     detail: {
       overview:
         "Construimos identidades de marca completas: desde el concepto estratégico hasta el sistema visual aplicado. No solo diseñamos logos, diseñamos lenguajes visuales coherentes que funcionan en cada punto de contacto con el cliente y que escalan con el crecimiento de la organización.",
@@ -49,7 +49,7 @@ const services = [
     title: "Experiencia de Usuario",
     medium: "UX / UI",
     description: "Interfaces y flujos de experiencia que reducen fricción y amplifican el impacto.",
-    span: "col-span-1 row-span-2",
+    span: "col-span-1 row-span-1 md:col-span-1 md:row-span-2",
     detail: {
       overview:
         "Diseñamos productos digitales centrados en las personas. Desde la investigación con usuarios hasta el prototipado y entrega de especificaciones de desarrollo, creamos experiencias que son intuitivas, accesibles y memorables.",
@@ -166,11 +166,11 @@ export function WorkSection() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="work" className="relative py-32 pl-6 md:pl-28 pr-6 md:pr-12">
+    <section ref={sectionRef} id="work" className="relative py-16 md:py-32 pl-6 md:pl-28 pr-6 md:pr-12">
       <div ref={headerRef} className="mb-16 flex items-end justify-between">
         <div>
           <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">02 / Servicios</span>
-          <h2 className="mt-4 font-[var(--font-bebas)] text-5xl md:text-7xl tracking-tight">LO QUE HACEMOS</h2>
+          <h2 className="mt-4 font-[var(--font-bebas)] text-4xl md:text-7xl tracking-tight">LO QUE HACEMOS</h2>
         </div>
         <p className="hidden md:block max-w-xs font-mono text-xs text-muted-foreground text-right leading-relaxed">
           Diseño, creatividad, innovación, estrategia y transformación digital agéntica.
@@ -179,7 +179,7 @@ export function WorkSection() {
 
       <div
         ref={gridRef}
-        className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 auto-rows-[180px] md:auto-rows-[200px]"
+        className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 auto-rows-[160px] md:auto-rows-[200px]"
       >
         {services.map((service, index) => (
           <ServiceCard key={index} service={service} index={index} persistHover={index === 0} />

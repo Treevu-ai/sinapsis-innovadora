@@ -4,7 +4,18 @@
       "PowerShell(Get-ChildItem \"C:\\\\Users\\\\acuba\\\\Projects\\\\interface\\\\components\" -Recurse | ForEach-Object { $_.FullName })",
       "PowerShell(pnpm dev *)",
       "Skill(deploy-to-vercel)",
-      "Bash(vercel inspect *)"
+      "Bash(vercel inspect *)",
+      "Bash(vercel whoami *)",
+      "Read(//c/Users/acuba/.local/share/com.vercel.cli/**)",
+      "Read(//c/Users/acuba/.config/vercel/**)",
+      "Bash(vercel env *)",
+      "PowerShell(Get-Content *)",
+      "Read(//mnt/c/Users/acuba/.local/share/com.vercel.cli/**)",
+      "Read(//mnt/c/Users/**)",
+      "Bash(vercel project *)",
+      "Bash(vercel --version)",
+      "Bash(node -e \"const fs=require\\('fs'\\),os=require\\('os'\\),path=require\\('path'\\); const dirs=[path.join\\(os.homedir\\(\\),'.local','share','com.vercel.cli'\\), path.join\\(os.homedir\\(\\),'.config','vercel'\\), '/root/.local/share/com.vercel.cli']; dirs.forEach\\(d=>{try{console.log\\(d,fs.readdirSync\\(d\\)\\)}catch\\(e\\){}}\\)\")",
+      "Bash(node *)"
     ]
   }
 }
